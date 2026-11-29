@@ -1,0 +1,17 @@
+{
+  "name": "\u4e00\u65e5 \u2014 Kanji N5",
+  "short_name": "ichinichi",
+  "description": "Flashcards des kanji JLPT N5 avec revisions espacees, audio japonais et suivi quotidien.",
+  "lang": "fr",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f4f2eb",
+  "theme_color": "#f4f2eb",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

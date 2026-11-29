@@ -1,0 +1,12 @@
+{
+  "name": "kanji-ichinichi",
+  "private": true,
+  "description": "Flashcards kanji N5 - site statique + fonction de synchronisation",
+  "scripts": {
+    "test": "node test/sync.test.mjs",
+    "init-db": "node scripts/init-db.mjs"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "1.2.0"
+  }
+}
