@@ -1,5 +1,7 @@
 # Kanji Ichinichi
 
+> **Projet personnel.** La seule donnée stockée côté serveur est la progression des cartes, rattachée à un code aléatoire de 12 caractères (aucun nom, aucun email). L'accès à la base passe par la variable d'environnement `DATABASE_URL`, absente de ce dépôt.
+
 Flashcards pour les 105 kanji du JLPT N5, avec une phrase d'exemple par kanji.
 
 En ligne : https://kanji-ichinichi.vercel.app
